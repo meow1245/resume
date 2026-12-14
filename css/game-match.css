@@ -1,0 +1,51 @@
+.match-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(64px, 1fr));
+  gap: 12px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.match-card {
+  aspect-ratio: 1 / 1;
+  border-radius: 18px;
+  border: 2px solid var(--border);
+  background: var(--cream);
+  font-size: 1.7rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-2px);
+}
+
+.match-card.flipped,
+.match-card.matched {
+  background: #ffffff;
+  border-color: var(--pink);
+}
+
+.match-card.matched {
+  background: #e9fbf5;
+  border-color: #52b788;
+}
+
+.match-win-msg {
+  text-align: center;
+  margin-top: 16px;
+  font-weight: 800;
+  color: var(--pink-dark);
+}

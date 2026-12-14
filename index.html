@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>可愛農村大廳主頁 ✨</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/farm-lobby.css" />
+</head>
+<body data-page="lobby">
+  <main class="farm-stage">
+    <div class="farm-scene" id="farm-scene">
+      <div class="layer-bg-placeholder">
+        <span>🌾 農村底圖預留區（目前以方格替代）</span>
+      </div>
+
+      <div class="layer-river" title="河流層（未來可做獨立水流圖層或水波動畫）">
+        <span>💧 蜿蜒小河流動層（方格替代）</span>
+      </div>
+
+      <div class="zone-layer">
+        <a href="resume.html" class="farm-zone-card">
+          <div class="zone-top-label">專區 01・履歷</div>
+          <div class="zone-square">📜 履歷分頁</div>
+        </a>
+
+        <a href="art.html" class="farm-zone-card">
+          <div class="zone-top-label">專區 02・繪圖</div>
+          <div class="zone-square">🎨 繪圖分頁</div>
+        </a>
+
+        <a href="games.html" class="farm-zone-card">
+          <div class="zone-top-label">專區 03・遊戲</div>
+          <div class="zone-square">🕹️ 遊戲分頁</div>
+        </a>
+      </div>
+
+      <div class="props-layer">
+        <button type="button" id="tree-prop" class="prop-tree" aria-label="點擊樹木搖晃並掉葉子">
+          <span class="prop-badge">🌳 搖搖樹</span>
+          <span class="tree-box">樹木方格<br><small>點我搖一搖</small></span>
+        </button>
+
+        <button type="button" id="windmill-prop" class="prop-windmill" aria-label="點擊風車轉動">
+          <span class="prop-badge">🌀 農村風車</span>
+          <span class="windmill-blades" id="windmill-blades">✚</span>
+          <span class="windmill-base">風車方格<br><small>點我轉一轉</small></span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/farm-lobby.js"></script>
+</body>
+</html>

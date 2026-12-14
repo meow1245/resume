@@ -1,0 +1,227 @@
+.farm-stage {
+  min-height: calc(100vh - 58px);
+  padding: 20px 16px 48px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f4f9ec;
+}
+
+.farm-scene {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 560px;
+  border-radius: 28px;
+  border: 3px solid #95d5b2;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.layer-bg-placeholder {
+  position: absolute;
+  inset: 0;
+  background-color: #edf7ed;
+  background-image:
+    linear-gradient(to right, rgba(116, 198, 157, 0.25) 2px, transparent 2px),
+    linear-gradient(to bottom, rgba(116, 198, 157, 0.25) 2px, transparent 2px);
+  background-size: 40px 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 12px 16px;
+  pointer-events: none;
+}
+
+.layer-bg-placeholder span {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid #95d5b2;
+  color: #2d6a4f;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.layer-river {
+  position: relative;
+  z-index: 2;
+  background: repeating-linear-gradient(
+    -45deg,
+    #caf0f8,
+    #caf0f8 14px,
+    #ade8f4 14px,
+    #ade8f4 28px
+  );
+  border: 2px solid #48cae4;
+  border-radius: 18px;
+  padding: 12px 16px;
+  text-align: center;
+  font-weight: 700;
+  color: #0077b6;
+  animation: river-flow 4s linear infinite;
+}
+
+@keyframes river-flow {
+  from { background-position: 0 0; }
+  to { background-position: 56px 0; }
+}
+
+.zone-layer {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.farm-zone-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.2s ease;
+}
+
+.farm-zone-card:hover {
+  transform: translateY(-4px);
+}
+
+.zone-top-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #2d6a4f;
+  background: rgba(255, 255, 255, 0.9);
+  align-self: flex-start;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.zone-square {
+  height: 118px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2.5px solid var(--pink);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--pink-dark);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.props-layer {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.prop-tree,
+.prop-windmill {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.prop-badge {
+  background: #fff;
+  border: 1.5px solid #74c69d;
+  color: #1b4332;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.tree-box {
+  width: 112px;
+  height: 112px;
+  border-radius: 20px;
+  background: #d8f3dc;
+  border: 2.5px solid #40916c;
+  color: #1b4332;
+  font-weight: 800;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform-origin: bottom center;
+}
+
+.tree-box.shaking {
+  animation: tree-shake 0.55s ease;
+}
+
+@keyframes tree-shake {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-8deg); }
+  45% { transform: rotate(8deg); }
+  70% { transform: rotate(-5deg); }
+  85% { transform: rotate(4deg); }
+}
+
+.falling-leaf {
+  position: absolute;
+  z-index: 10;
+  pointer-events: none;
+  font-size: 1.25rem;
+  animation: leaf-drop 1.4s ease-in forwards;
+}
+
+@keyframes leaf-drop {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(36px, 120px) rotate(220deg);
+  }
+}
+
+.windmill-blades {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff3b0;
+  border: 2.5px solid #e09f3e;
+  color: #9e2a2b;
+  font-size: 1.8rem;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  transition: transform 0.2s ease;
+}
+
+.windmill-blades.spinning {
+  animation: mill-spin 0.7s linear infinite;
+}
+
+@keyframes mill-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.windmill-base {
+  width: 112px;
+  padding: 8px;
+  border-radius: 16px;
+  background: #ffe8d6;
+  border: 2.5px solid #ddbea9;
+  color: #6b4423;
+  font-weight: 800;
+  font-size: 0.88rem;
+  text-align: center;
+}

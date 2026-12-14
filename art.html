@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>繪圖分頁 🎨</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/art.css" />
+</head>
+<body data-page="art">
+  <main class="page-wrap">
+    <div class="page-header">
+      <h1>🎨 我的繪圖小畫廊</h1>
+      <p>點選任一幅畫作，就能看看創作靈感與小故事！</p>
+    </div>
+
+    <section class="art-grid" id="art-grid"></section>
+
+    <div id="art-modal" class="art-modal" aria-hidden="true">
+      <div class="art-modal-inner cute-card">
+        <button id="art-close" class="art-close" type="button">✕</button>
+        <div id="art-modal-preview" class="art-modal-preview"></div>
+        <h2 id="art-modal-title" style="margin:12px 0 6px;"></h2>
+        <p id="art-modal-meta" style="font-size:0.85rem;color:var(--pink-dark);font-weight:700;margin-bottom:10px;"></p>
+        <p id="art-modal-desc" style="color:var(--muted);"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/art.js"></script>
+</body>
+</html>

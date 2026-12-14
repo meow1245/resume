@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>履歷分頁 ✨</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/resume.css" />
+</head>
+<body data-page="resume">
+  <main class="page-wrap">
+    <div class="page-header">
+      <h1>📜 我的可愛履歷</h1>
+      <p>自傳・水平學經歷拉桿・技能樹專屬作品分頁與證照成績</p>
+    </div>
+
+    <section class="cute-card resume-section">
+      <h2>🌸 關於我（自傳）</h2>
+      <p class="bio-text">
+        嗨！我是喜歡把腦中奇思妙想變成可愛畫面與互動體驗的創作者。無論是在學校修課、打工累積觀察力，或是在團隊中協作完成專案，我都習慣用好奇心與細心把事情做好。希望透過這份網頁履歷，讓你看到我真正的樣子 OuO！
+      </p>
+    </section>
+
+    <section class="cute-card resume-section">
+      <h2>⏳ 學經歷水平拉桿時間軸</h2>
+      <p class="hint">拖曳下方水平拉桿，看看我在不同時期的「讀書 / 打工 / 上班」紀錄：</p>
+
+      <div class="slider-control">
+        <span id="timeline-range-label" class="range-badge">2021・讀書</span>
+        <input id="timeline-slider" type="range" min="0" max="3" step="1" value="0" aria-label="學經歷時間拉桿" />
+      </div>
+
+      <div class="timeline-track" id="timeline-track"></div>
+      <div class="timeline-detail" id="timeline-detail"></div>
+    </section>
+
+    <section class="cute-card resume-section">
+      <h2>🌳 技能樹（每個技能有自己的作品介紹分頁）</h2>
+      <p class="hint">點擊任一技能節點，會前往該技能專屬的作品介紹分頁並附上 YouTube 介紹影片。</p>
+      <div class="skill-tree-grid" id="skill-tree-grid"></div>
+    </section>
+
+    <section class="cute-card resume-section">
+      <h2>🏅 證照與測驗成績（Hover 或點擊查看分數）</h2>
+      <div class="cert-grid" id="cert-grid"></div>
+      <div id="cert-score-box" class="cert-score-box">
+        將滑鼠移到證照上，或點一下證照，就會在這裡顯示分數與說明 ✨
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
