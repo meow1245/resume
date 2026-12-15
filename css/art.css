@@ -1,1 +1,22 @@
-.art-item{background:#fffdf5;border:2px solid #dbe6cf;border-radius:22px;padding:15px;text-align:left}.art-item:hover{transform:translateY(-3px)}dialog{border:3px solid #b9d3ac;border-radius:25px;padding:25px;max-width:min(500px,90vw)}dialog::backdrop{background:#293e3099}
+.art-item {
+  background: #fffdf5;
+  border: 2px solid #dbe6cf;
+  border-radius: 22px;
+  padding: 15px;
+  text-align: left;
+}
+
+.art-item:hover {
+  transform: translateY(-3px);
+}
+
+dialog {
+  border: 3px solid #b9d3ac;
+  border-radius: 25px;
+  padding: 25px;
+  max-width: min(500px, 90vw);
+}
+
+dialog::backdrop {
+  background: #293e3099;
+}
