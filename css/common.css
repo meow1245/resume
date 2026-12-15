@@ -1,1 +1,176 @@
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'Trebuchet MS','Noto Sans TC',system-ui,sans-serif;color:#42563c;background:#f2f5e9}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e5a947;outline-offset:3px}header{position:sticky;top:0;z-index:50;background:#fffdf3ef;border-bottom:2px solid #dce8cf;backdrop-filter:blur(12px)}.bar{display:flex;align-items:center;gap:15px;justify-content:space-between;flex-wrap:wrap;padding:11px 25px}.brand{font-weight:900;font-size:1.25rem}.nav{display:flex;gap:6px;flex-wrap:wrap}.nav a{padding:8px 12px;border-radius:14px;font-weight:800}.nav a:hover,.nav a.on{background:#dbeecf}.audio{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.85rem}.audio button,.audio select{background:white;border:2px solid #d6e3cd;border-radius:10px;padding:6px}.audio input{width:80px;accent-color:#6c9c70}.container{max-width:1080px;margin:0 auto;padding:35px 20px 65px}.hero{text-align:center;margin:0 auto 28px}.hero h1{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0}.hero p{color:#70846d}.card{background:#fffdf5;border:2px solid #dbe6cf;border-radius:25px;padding:25px;box-shadow:0 8px 0 #e1e8d5;margin-bottom:23px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:20px}.btn{border:0;background:#76a678;color:white;font-weight:900;padding:11px 18px;border-radius:15px;display:inline-block}.btn:hover{background:#598d62}.placeholder{min-height:165px;display:grid;place-items:center;border:3px dashed #c9d8b7;background:repeating-linear-gradient(45deg,#eaf1dc 0 20px,#dfe9d0 20px 40px);border-radius:18px;font-size:3rem}.muted{color:#788b73}footer{text-align:center;padding:25px;color:#83957c;font-size:.85rem}@media(max-width:700px){.bar{justify-content:center;padding:8px}.card{padding:18px}}
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Trebuchet MS', 'Noto Sans TC', system-ui, sans-serif;
+  color: #42563c;
+  background: #f2f5e9;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #e5a947;
+  outline-offset: 3px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fffdf3ef;
+  border-bottom: 2px solid #dce8cf;
+  backdrop-filter: blur(12px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 11px 25px;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 1.25rem;
+}
+
+.nav {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  padding: 8px 12px;
+  border-radius: 14px;
+  font-weight: 800;
+}
+
+.nav a:hover,
+.nav a.on {
+  background: #dbeecf;
+}
+
+.audio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.audio button,
+.audio select {
+  background: white;
+  border: 2px solid #d6e3cd;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+.audio input {
+  width: 80px;
+  accent-color: #6c9c70;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 35px 20px 65px;
+}
+
+.hero {
+  text-align: center;
+  margin: 0 auto 28px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin: 8px 0;
+}
+
+.hero p {
+  color: #70846d;
+}
+
+.card {
+  background: #fffdf5;
+  border: 2px solid #dbe6cf;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 8px 0 #e1e8d5;
+  margin-bottom: 23px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 20px;
+}
+
+.btn {
+  border: 0;
+  background: #76a678;
+  color: white;
+  font-weight: 900;
+  padding: 11px 18px;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #598d62;
+}
+
+.placeholder {
+  min-height: 165px;
+  display: grid;
+  place-items: center;
+  border: 3px dashed #c9d8b7;
+  background: repeating-linear-gradient(45deg, #eaf1dc 0 20px, #dfe9d0 20px 40px);
+  border-radius: 18px;
+  font-size: 3rem;
+}
+
+.muted {
+  color: #788b73;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #83957c;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 700px) {
+  .bar {
+    justify-content: center;
+    padding: 8px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
